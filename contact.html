@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Creative Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎨 Creative Studio</h1>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="contact.html" class="active">Контакты</a>
+            </nav>
+        </header>
+
+        <main class="main">
+            <h2 class="page-title">Свяжитесь с нами</h2>
+            
+            <div class="contact-grid">
+                <!-- Контактная информация -->
+                <div class="contact-info">
+                    <h3>📞 Наши контакты</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+998901234567">+998 (90) 123-45-67</a></p>
+                            <p><a href="tel:+998712345678">+998 (71) 234-56-78</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@creativestudio.uz">info@creativestudio.uz</a></p>
+                            <p><a href="mailto:support@creativestudio.uz">support@creativestudio.uz</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Ташкент, ул. Амира Темура, 15</p>
+                            <p>Бизнес-центр "Creative Tower", 5 этаж</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн - Пт: 09:00 - 18:00</p>
+                            <p>Сб - Вс: Выходной</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘 Telegram</a>
+                        <a href="#" class="social-link">📷 Instagram</a>
+                        <a href="#" class="social-link">👍 Facebook</a>
+                        <a href="#" class="social-link">💼 LinkedIn</a>
+                    </div>
+                </div>
+                
+                <!-- Форма обратной связи -->
+                <div class="contact-form">
+                    <h3>📝 Напишите нам</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="ivan@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+998 (90) 123-45-67">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Тема *</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Вопрос о сотрудничестве">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Напишите ваше сообщение здесь..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">✉️ Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Карта -->
+            <div class="map-section">
+                <h3>🗺️ Мы на карте</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9597.712168045465!2d69.278737!3d41.312336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0b3c5e5e5f%3A0x7c5c5c5c5c5c5c5c!2sTashkent!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Creative Studio. Все права защищены.</p>
+            <p style="margin-top: 10px;">📞 +998 (90) 123-45-67 | ✉️ info@creativestudio.uz</p>
+        </footer>
+    </div>
+</body>
+</html>
